@@ -22,6 +22,7 @@
         <docker.image.name>amigoscode-api</docker.image.name>
         <docker.image.tag/>
         <jsonwebtoken.version>0.11.5</jsonwebtoken.version>
+        <aws.java.sdk.version>2.20.26</aws.java.sdk.version>
     </properties>
 
     <dependencies>
@@ -119,6 +120,12 @@
             <artifactId>jjwt-jackson</artifactId>
             <version>${jsonwebtoken.version}</version>
             <scope>runtime</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>software.amazon.awssdk</groupId>
+            <artifactId>s3</artifactId>
+            <version>${aws.java.sdk.version}</version>
         </dependency>
 
     </dependencies>
